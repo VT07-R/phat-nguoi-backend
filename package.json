@@ -1,0 +1,16 @@
+{
+  "name": "phat-nguoi-checker-backend",
+  "version": "1.0.0",
+  "description": "Backend for Phát Người Checker",
+  "main": "api/check.js",
+  "type": "module",
+  "scripts": {
+    "start": "vercel dev",
+    "deploy": "vercel deploy --prod"
+  },
+  "dependencies": {
+  },
+  "devDependencies": {
+    "vercel": "^32.3.0"
+  }
+}
